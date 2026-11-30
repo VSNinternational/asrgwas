@@ -1,0 +1,16 @@
+citHeader("To cite ASRgwas in publications use:")
+
+bibentry(
+  bibtype = "Manual",
+  title   = "ASRgwas: An R package to perform complex Genome-Wide Association Studies (GWAS)",
+  author  = c(
+    as.person("Giovanni Galli"),
+    as.person("Salvador A. Gezan"),
+    as.person("Didier A. Murillo"),
+    as.person("Darren Murray")),
+  year     = 2026,
+  organization = "VSN International",
+  address = "Hemel Hempstead, United Kingdom",
+  note = paste("Version", meta$Version),
+  textVersion = paste0("Galli, G., Gezan, S.A., Murillo, D.A., and Murray, D. 2026. ASRgwas: An R package to perform complex Genome-Wide Association Studies (GWAS). Version ", meta$Version, ". VSN International, Hemel Hempstead, United Kingdom.")
+)

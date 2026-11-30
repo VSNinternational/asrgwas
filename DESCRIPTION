@@ -1,0 +1,53 @@
+Type: Package
+Package: ASRgwas
+Title: ASRgwas an R package to perform Genome-Wide Association Studies
+    (GWAS)
+Version: 1.1.4
+Authors@R: c(
+    person("Salvador", "Gezan", email = "salvador.gezan@vsni.co.uk", role = c("aut", "cre")),
+    person("Giovanni", "Galli", , role = "aut"),
+    person("Didier", "Murillo", , role = "aut"),
+    person("Darren", "Murray", , role = "aut"),
+    person("VSN International", email = "support@vsni.co.uk", role = "cph")
+  )
+Description: ASRgwas is a comprehensive R package designed to perform
+    Genome-Wide Association Studies (GWAS) using the modelling flexibility
+    available in ASReml-R. This library assists with preparing and
+    auditing phenotypic and genomic data; fitting GWAS models and
+    identifying significant markers; and evaluating and exploring output.
+License: MIT + file LICENSE
+Depends: 
+    R (>= 4.3.0)
+Imports:
+    cli,
+    data.table,
+    ggplot2,
+    ggrepel,
+    Matrix,
+    methods,
+    stringr,
+    parallel,
+    Rcpp,
+    ASRgenomics (>= 1.1.5),
+    ASRtools
+Enhances:
+    asreml
+Suggests: 
+    knitr,
+    rmarkdown,
+    spelling,
+    testthat (>= 3.0.0),
+    R.rsp
+VignetteBuilder: knitr, R.rsp
+Remotes:
+    VSNinternational/asrtools@*release
+Config/testthat/edition: 3
+LinkingTo: 
+    Rcpp,
+    RcppArmadillo
+SystemRequirements: C++20
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Language: en-GB
+Config/roxygen2/version: 8.0.0
